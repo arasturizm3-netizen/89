@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: gpt-final-backend
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    region: frankfurt
